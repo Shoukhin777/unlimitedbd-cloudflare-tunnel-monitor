@@ -1,0 +1,9 @@
+{
+  "fixture": {
+    "success": true,
+    "result": {
+      "status": "healthy",
+      "deleted_at": null
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# UnlimitedBD Cloudflare Tunnel Monitor
+
+> Read one explicitly authorized Cloudflare Tunnel status and normalize it without relying on the retired embedded connections field.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Fixture Cloudflare API response or explicit account/tunnel IDs and read-only Cloudflare API token in environment.
+
+Outputs: Tunnel status, deletion indicator and conservative readiness assessment.
+
+Limits: Fixed GET to official Cloudflare API. No tunnel creation, token acquisition, connector mutations or origin reachability proof. A healthy tunnel does not prove end-to-end application health.
